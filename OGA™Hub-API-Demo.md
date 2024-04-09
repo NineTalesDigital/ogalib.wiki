@@ -20,5 +20,6 @@ We can see from the output as a JSON object that there is information about the 
 ## Asset Browser
 One of the projects available in the ogalib package is the Asset Browser.  This is an application implemented with ogalib and Prime Engine.  The ogalib is utilized to download the asset data, and the Prime Engine is utilized to display the asset.  Once compiled and run, you can enter the asset ID (which was 283) manually into the application to display it.
 
+![image](https://github.com/NineTalesDigital/ogalib/assets/151403/14e0a043-3ec0-4943-98ab-95339a002d60)
 
-
+Congrats!  You are well on your way to integrating OGA™ Ownable Game Assets into your project!
