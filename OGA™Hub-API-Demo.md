@@ -6,7 +6,7 @@ Visit the [documentation of the API](https://ogahub.com/API/Docs).  The API is a
 
 The first step is to have an asset ready.  Simply take a PNG image file and upload it through the [/AddAsset/v1/](https://ogahub.com/API/AddAsset/v1/) API call.  If you don't have an asset ready yet, or just want to test the API without your own assets yet, you can download any image from a [web search](https://www.google.com/search?q=video+game+assets&sca_esv=dbfc0a3352e492de&sca_upv=1&rlz=1C1CHBF_enCA982CA982&udm=2&biw=2190&bih=1250&sxsrf=ACQVn090eakjnC6vOqOhJYc_2kusBMZbuQ%3A1712683397503&ei=hXkVZsGoHqLcptQPrOqmmAk&ved=0ahUKEwiB_5Ts0rWFAxUirokEHSy1CZMQ4dUDCBA&uact=5&oq=video+game+assets&gs_lp=Egxnd3Mtd2l6LXNlcnAiEXZpZGVvIGdhbWUgYXNzZXRzMgUQABiABDIGEAAYBRgeMgcQABiABBgYMgcQABiABBgYSOMMUIwGWK4LcAJ4AJABAJgBQKAB6AKqAQE2uAEDyAEA-AEBmAIIoAL2AsICChAAGIAEGIoFGEPCAgQQIxgnwgIGEAAYCBgemAMAiAYBkgcBOKAH-B0&sclient=gws-wiz-serp).  Drag-and-drop the image into the field and observe the API call output.
 
-![image](https://github.com/NineTalesDigital/ogalib/assets/151403/7b7de066-c787-4c1a-b11b-9406de03b45a)
+![image](https://github.com/NineTalesDigital/ogalib/assets/151403/4061100f-070f-41b0-be6c-4c58c5dd381a)
 
 You can see that the file was uploaded successfully by observing the output.  This is a JSON object, and it contains the asset ID.  In this case, the asset ID is 2161, and this will be used in the upcoming parts of this tutorial.
 
