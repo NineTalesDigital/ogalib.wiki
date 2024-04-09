@@ -21,4 +21,4 @@ A short description of each project is available in the [readme of the repo](htt
 Since ogalib at its core is a coding library, we are providing a very small, lightweight game engine called Prime Engine to help visualize the assets while you develop your game ogalib.  This Hello, World example is a great way to test that everything is setup correctly and to become ready for the next steps.
 
 ### Next Steps
-With everything downloaded and installed, the next steps is to follow the [Link Text](OGA™Hub API Demo).
+With everything downloaded and installed, the next steps is to follow the [[OGA™Hub API Demo]].
