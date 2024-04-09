@@ -23,3 +23,6 @@ One of the projects available in the ogalib package is the Asset Browser.  This 
 ![image](https://github.com/NineTalesDigital/ogalib/assets/151403/14e0a043-3ec0-4943-98ab-95339a002d60)
 
 Congrats!  You are well on your way to integrating OGA™ Ownable Game Assets into your project!
+
+The next steps are to learn more about advanced assets such as GLTF and FBX models and NFT+ files.  Because these assets include additional files in their formats such as textures or game properties, the OGA™Hub servers will process these assets after they are uploaded and generate additional assets that are relevant for game development.
+
