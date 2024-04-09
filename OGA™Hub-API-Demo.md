@@ -24,5 +24,7 @@ One of the projects available in the ogalib package is the Asset Browser.  This 
 
 Congrats!  You are well on your way to integrating OGA™ Ownable Game Assets into your project!
 
-The next steps are to learn more about advanced assets such as GLTF and FBX models and NFT+ files.  Because these assets include additional files in their formats such as textures or game properties, the OGA™Hub servers will process these assets after they are uploaded and generate additional assets that are relevant for game development.  Visit [[OGA™Hub Asset Processing]] to move forward.
+The next steps are to learn more about advanced assets such as GLTF and FBX models and NFT+ files.  Because these assets include additional files in their formats such as textures or game properties, the OGA™Hub servers will process these assets after they are uploaded and generate additional assets that are relevant for game development.
+
+Visit [[OGA™Hub Asset Processing]] to move forward.
 
