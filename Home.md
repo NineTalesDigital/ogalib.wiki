@@ -1,16 +1,16 @@
 Thank you for your interest in our OGA™ technology.
 
-What is an OGA?
+### What is an OGA?
 OGA stands for Ownable Game Asset. It is an asset that is created on the blockchain. The magic behind OGAs is that they are blockchain-based non-fungible assets (NFTs), meaning each asset is unique, provably rare, and owned by you. Each OGA has a unique elements that are recorded on a blockchain, and it is interpreted by the application.
 
-How can I get started creating OGAs for my game project?
+### How can I get started creating OGAs for my game project?
 You can get started and deploy OGAs to users in minutes.  If you have an asset ready-to-go, you can make use of our OGA™Hub API and our ogalib developer suite to see OGA™ in action.
 
 Links to get started:
 - [The ogalib Releases](https://github.com/NineTalesDigital/ogalib/releases)
 - [OGA™Hub API](https://ogahub.com/API)
 
-Firstly, download the latest release of ogalib.  This is a small collection of [Visual Studio](https://visualstudio.microsoft.com/vs/community/) projects.  Be sure to select Desktop development with C++ as the installation option if you haven't already.
+Firstly, download the latest release of ogalib.  This is a small collection of [Visual Studio](https://visualstudio.microsoft.com/vs/community/) projects.  Be sure to select "Desktop development with C++" as the installation option if you haven't already.
 
 ![image](https://github.com/NineTalesDigital/ogalib/assets/151403/6aad3d5b-f9fd-4aae-9e18-f8e83fcc9fdf)
 
@@ -20,3 +20,5 @@ A short description of each project is available in the [readme of the repo](htt
 
 Since ogalib at its core is a coding library, we are providing a very small, lightweight game engine called Prime Engine to help visualize the assets while you develop your game ogalib.  This Hello, World example is a great way to test that everything is setup correctly and to become ready for the next steps.
 
+### Next Steps
+With everything downloaded and installed, the next steps is to follow the [Link Text](OGA™Hub API Demo).
