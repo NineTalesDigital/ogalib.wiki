@@ -8,7 +8,7 @@ You can get started and deploy OGAs to users in minutes.  If you have an asset r
 
 Links to get started:
 - [The ogalib Releases](https://github.com/NineTalesDigital/ogalib/releases)
-- [OGA™Hub API](https://ogahub.com/API)
+- [OGA™Hub API](https://ogahub.com/API/Docs)
 
 Firstly, download the latest release of ogalib.  This is a small collection of [Visual Studio](https://visualstudio.microsoft.com/vs/community/) projects.  Be sure to select "Desktop development with C++" as the installation option if you haven't already.
 
