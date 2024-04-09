@@ -4,14 +4,14 @@ Before your OGA™ Ownable Game Assets can be minted onto the blockchain for you
 ## OGA™Hub API Documentation
 Visit the [documentation of the API](https://ogahub.com/API/Docs).  The API is a set of HTTPS calls that can be performed by developers.  The documentation pages offer a live demo of the calls so you won't have to install anything additionally to move forward.
 
-The first step is to have an asset ready.  Simply take a PNG image file and upload it through the [/AddAsset/v1/](https://ogahub.com/API/AddAsset/v1/) API call.  If you don't have an asset ready yet, or just want to test the API without your own assets yet, you can download any image from a [web search](https://www.google.com/search?q=video+game+assets&sca_esv=dbfc0a3352e492de&sca_upv=1&rlz=1C1CHBF_enCA982CA982&udm=2&biw=2190&bih=1250&sxsrf=ACQVn090eakjnC6vOqOhJYc_2kusBMZbuQ%3A1712683397503&ei=hXkVZsGoHqLcptQPrOqmmAk&ved=0ahUKEwiB_5Ts0rWFAxUirokEHSy1CZMQ4dUDCBA&uact=5&oq=video+game+assets&gs_lp=Egxnd3Mtd2l6LXNlcnAiEXZpZGVvIGdhbWUgYXNzZXRzMgUQABiABDIGEAAYBRgeMgcQABiABBgYMgcQABiABBgYSOMMUIwGWK4LcAJ4AJABAJgBQKAB6AKqAQE2uAEDyAEA-AEBmAIIoAL2AsICChAAGIAEGIoFGEPCAgQQIxgnwgIGEAAYCBgemAMAiAYBkgcBOKAH-B0&sclient=gws-wiz-serp).  Drag-and-drop the image into the field and observe the API call output.
+The first step is to have an asset ready.  Simply take a PNG image file and upload it through the [/AddAsset/v1/](https://ogahub.com/API/Docs/AddAsset/v1/) API call.  If you don't have an asset ready yet, or just want to test the API without your own assets yet, you can download any image from a [web search](https://www.google.com/search?q=video+game+assets&sca_esv=dbfc0a3352e492de&sca_upv=1&rlz=1C1CHBF_enCA982CA982&udm=2&biw=2190&bih=1250&sxsrf=ACQVn090eakjnC6vOqOhJYc_2kusBMZbuQ%3A1712683397503&ei=hXkVZsGoHqLcptQPrOqmmAk&ved=0ahUKEwiB_5Ts0rWFAxUirokEHSy1CZMQ4dUDCBA&uact=5&oq=video+game+assets&gs_lp=Egxnd3Mtd2l6LXNlcnAiEXZpZGVvIGdhbWUgYXNzZXRzMgUQABiABDIGEAAYBRgeMgcQABiABBgYMgcQABiABBgYSOMMUIwGWK4LcAJ4AJABAJgBQKAB6AKqAQE2uAEDyAEA-AEBmAIIoAL2AsICChAAGIAEGIoFGEPCAgQQIxgnwgIGEAAYCBgemAMAiAYBkgcBOKAH-B0&sclient=gws-wiz-serp).  Drag-and-drop the image into the field and observe the API call output.
 
 ![image](https://github.com/NineTalesDigital/ogalib/assets/151403/cd22bfb7-8145-4eba-9dae-df320ebedca4)
 
 You can see that the file was uploaded successfully by observing the output.  This is a JSON object, and it contains the asset ID.  In this case, the asset ID is 283, and this will be used in the upcoming parts of this tutorial.
 
 ### Getting the Asset
-Head over to the next API call [/GetAssetInfo/v1/](https://ogahub.com/API/GetAssetInfo/v1/).  Enter the asset ID generated from the first step, which in this example was 283.
+Head over to the next API call [/GetAssetInfo/v1/](https://ogahub.com/API/Docs/GetAssetInfo/v1/).  Enter the asset ID generated from the first step, which in this example was 283.
 
 ![image](https://github.com/NineTalesDigital/ogalib/assets/151403/4fe82100-c312-4ab3-a428-a7c8c7f92aee)
 
