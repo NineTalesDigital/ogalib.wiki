@@ -1,4 +1,3 @@
-# OGA™Hub API Demo
 Before your OGA™ Ownable Game Assets can be minted onto the blockchain for your players, you need to get those raw assets onto the OGA™Hub.  Follow this simple tutorial to get started.
 
 ## OGA™Hub API Documentation
